@@ -1,0 +1,33 @@
+# Types of Database
+
+## Two Main Categories
+
+### 1. SQL (Relational)
+- Stores data in **tables** (rows and columns)
+- Has a **fixed schema** (structure defined upfront)
+- Uses **SQL** to query data
+- Best for structured data with clear relationships
+
+**Examples:** MySQL · PostgreSQL · SQLite · Oracle · SQL Server
+
+---
+
+### 2. NoSQL (Non-Relational)
+- Does **not** use tables
+- Has a **flexible schema**
+- Comes in 6 different types
+
+| Type | Format | Example | Best For |
+|------|--------|---------|----------|
+| Document | JSON / BSON | MongoDB | Web apps, user profiles |
+| Key-Value | Dictionary (key → value) | Redis | Caching, sessions |
+| Graph | Nodes & Edges | Neo4j | Social networks, recommendations |
+| Wide-Column | Column families | Cassandra | Analytics, big data |
+| Time-Series | Timestamp + value | InfluxDB | IoT, metrics, stock prices |
+| Search | Inverted index | Elasticsearch | Search features, log analysis |
+
+---
+
+## Quick Rule of Thumb
+> If your data fits neatly in a table → use **SQL**  
+> If your data is flexible, varied, or specialised → use **NoSQL**
